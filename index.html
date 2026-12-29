@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PIXO: Consume Less. Create More.</title>
+<meta name="claude:search" content="Brand website for PIXO, offline creative experience boxes. Visitors explore five boxes for mystery solving, family games, drawing, handmade crafts and reading, plus the brand story and philosophy. Bright, playful pixel-and-box design.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700;800&family=Readex+Pro:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf8ec;--ink:#1c1022;--pink:#ff1f8e;--orange:#ff7d00;--yellow:#ffc400;--purple:#8c4ad8;--plum:#3b1458;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1022;--ink:#fdf3e4;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1022;--ink:#fdf3e4;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:300 1.05rem/1.65 'Readex Pro',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:'Baloo Bhaijaan 2',system-ui,sans-serif;line-height:1.1;font-weight:800}
+h1{font-size:clamp(2.8rem,9vw,6.5rem)}h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:1rem}h3{font-size:1.7rem}
+a{color:inherit}a:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:center;padding:.8rem 5vw;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none}nav a[aria-current]{text-decoration:underline 4px var(--pink);text-underline-offset:6px}
+nav img{width:84px;margin-right:auto;display:block}
+img{max-width:100%;display:block}
+.logo{filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 1px #fff)}
+section{padding:3.5rem 5vw}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2.5rem;align-items:center}
+.btn{display:inline-block;background:var(--pink);color:#1c1022;font-weight:500;text-decoration:none;padding:.75rem 1.4rem;border:3px solid #1c1022;border-radius:12px;box-shadow:5px 5px 0 #1c1022;margin-top:1.4rem;transition:.15s}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 #1c1022}
+.photo{border:4px solid #1c1022;border-radius:18px;box-shadow:10px 10px 0 var(--c,var(--purple));width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero .photo{rotate:3deg;--c:var(--yellow)}
+.band{background:var(--c);color:var(--t,#1c1022)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem;align-items:center;padding:3rem 5vw;text-decoration:none}
+.row:nth-child(even) .art{order:2}
+@media(max-width:700px){.row:nth-child(even) .art{order:0}}
+.art .photo{--c:#1c1022;transition:rotate .25s,scale .25s;max-width:520px;margin:auto}
+.row:hover .photo{rotate:-2deg;scale:1.02}
+.soon{display:grid;place-content:center;text-align:center;background:repeating-conic-gradient(#fdf8ec 0 25%,#ffe7a3 0 50%) 0/48px 48px;color:#1c1022;font:800 clamp(2rem,6vw,3.5rem)/1.2 'Baloo Bhaijaan 2',sans-serif}
+.soon small{font:500 .9rem 'Readex Pro',sans-serif}
+.ar{font-size:clamp(2.6rem,7vw,4.5rem)}
+.px{height:24px;background:linear-gradient(90deg,var(--pink) 25%,var(--orange) 0 50%,var(--yellow) 0 75%,var(--purple) 0) 0/96px 100%}
+ul{padding-left:1.2rem}li{margin:.3rem 0}li::marker{content:"■  ";color:var(--pink)}
+p{max-width:60ch}
+footer{background:#1c1022;color:#fdf8ec;padding:2.5rem 5vw}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#home" aria-label="PIXO home"><img class="logo" src="logo.png" alt="PIXO"></a><a href="#about">About</a><a href="#boxes">Our boxes</a><a href="#philosophy">Philosophy</a><a href="#contact">Contact</a></nav>
+<main id="app"></main>
+<div class="px"></div>
+<footer><h3>Consume Less. Create More.</h3><p>PIXO creative experience boxes. <a href="#contact">Get in touch</a></p></footer>
+<script>
+const B=[
+{id:'case',n:'حل القضية',en:'Solve the case',c:'#3b1458',t:'#fdf8ec',img:'case.jpg',s:'A detective experience where you crack a fictional mystery from the evidence.',why:'To swap watching a mystery for solving one, and to practise noticing, reasoning and arguing your theory.',exp:'Lay the evidence on the table, question every suspect profile and decide who is telling the truth.',inc:['Clues and evidence','Suspect profiles','Coded messages','Investigation documents'],how:['Open the file and read the case','Examine the evidence and decode the messages','Name your answer and defend it'],note:'The pictured edition is called “The Last Message”.'},
+{id:'lamma',n:'لِمّة',en:'Get together',c:'#8c4ad8',img:'game.jpg',s:'Group games that bring the family around one table.',why:'To turn time in the same room into time actually spent together.',exp:'Laughing, competing and talking, with every screen out of the way.',inc:['Group games','Board games','Card games','Interactive activities'],how:['Gather your people','Pick a game','Play, then pick another'],note:'Current packaging shows 2–4 players, ages 8+, 30–60 minutes.'},
+{id:'doodle',n:'شخبطها',en:'Doodle it',c:'#ff1f8e',img:'doodle.jpg',s:'A drawing experience for anyone who thinks they “can’t draw”.',why:'To make a blank page feel like an invitation, with no skill test.',exp:'Loose, colourful, pressure-free drawing that is allowed to be messy.',inc:['Sketchbooks','Posters','Drawing challenges and creative prompts','Selected art supplies'],how:['Pick a prompt','Grab a colour and start','Keep it, pin it or gift it']},
+{id:'make',n:'اعملها',en:'Make it',c:'#ff7d00',img:'craft.jpg',s:'Make something real with your own hands.',why:'To feel the pride of holding something that did not exist before you made it.',exp:'Slow, hands-on focus, a few happy mistakes and a finished piece.',inc:['Craft materials','Tools','Instructions','Creative projects'],how:['Choose a project','Follow the steps at your pace','Use, display or give what you made']},
+{id:'read',n:'اقلبها',en:'Flip it',c:'#ffc400',s:'Reading you can write in, track and play with.',why:'To make reading feel active and keep you coming back to the page.',exp:'A quiet ritual with small challenges that give each chapter a purpose.',inc:['Reading journals','Bookmarks','Reading challenges','Reading activities'],how:['Choose a book and a challenge','Read and mark your place','Capture your thoughts in the journal']}];
+const art=b=>b.img?`<img class="photo" src="${b.img}" alt="${b.en} box">`:`<div class="photo soon" role="img" aria-label="Box design coming soon"><span dir="rtl">اقلبها</span><small>Box design coming soon</small></div>`;
+const list=()=>B.map(b=>`<a class="row band" style="--c:${b.c};--t:${b.t||'#1c1022'}" href="#${b.id}"><div class="art">${art(b)}</div><div><h3 class="ar" lang="ar" dir="rtl" style="text-align:left">${b.n}</h3><h3>${b.en}</h3><p>${b.s}</p><p><u>Open this box</u></p></div></a>`).join('');
+const why=`<section class="split"><h2>Why PIXO exists</h2><p>So much free time disappears into passive scrolling. Putting the phone down is easier when something better is already waiting, so PIXO packs that something into a box.</p></section>`;
+const P={
+home:()=>`<section class="hero split"><div><h1>Consume Less.<br>Create More.</h1><p>PIXO makes offline experience boxes for creating, playing, reading, exploring and connecting.</p><a class="btn" href="#boxes">Explore the five boxes</a></div><img class="photo" src="doodle.jpg" alt="PIXO box surrounded by paints and pencils"></section><div class="px"></div><section><h2>Five boxes, five ways in</h2></section>${list()}${why}`,
+boxes:()=>`<section><h1>Our boxes</h1><p>Pick the kind of time you want to have. Contents, packaging, pricing and availability are still being developed.</p></section>${list()}`,
+about:()=>`<section class="split"><div><h1>Pixel + Boxes</h1><p><b>Pixel</b> is the digital world we live in. <b>Boxes</b> are what you can open, touch and share in the real one. PIXO lives where we trade a little of the first for more of the second.</p></div><img class="photo" src="craft.jpg" alt="PIXO box with yarn and crochet flowers"></section>${why}<section class="band split" style="--c:#ffc400"><div><h2>Mission</h2><p>Make it easy to step away from the screen with ready-to-experience activities.</p></div><div><h2>Vision</h2><p>Everyday life where making things and being together come first.</p></div></section><section><h2>What we want you to take with you</h2><p>Curiosity, something you made, a story from game night and the feeling that the hour was yours.</p><a class="btn" href="#boxes">Find your box</a></section>`,
+philosophy:()=>`<section><h1>Screens show.<br>Hands do.</h1></section>`+[['#1c1022','#fdf8ec','Scroll','One more video, then another. Time passes and nothing stays.'],['#8c4ad8','#1c1022','Pause','Put the phone face down. Open a box.'],['#ff7d00','#1c1022','Make','Draw it, build it, decode it, read it. Imperfect counts.'],['#ff1f8e','#1c1022','Share','Show someone. Play together. Keep the memory.']].map(x=>`<section class="band" style="--c:${x[0]};--t:${x[1]}"><h2>${x[2]}</h2><p>${x[3]}</p></section>`).join('')+`<section><p>PIXO isn’t against screens. It’s for having more than screens.</p><a class="btn" href="#boxes">Open a box</a></section>`,
+contact:()=>`<section><h1>Say hello</h1><p>Questions, ideas or collaborations? Email or call us.</p><ul><li>Email: <a href="mailto:joyawod@gmail.com">joyawod@gmail.com</a></li><li>Phone: <a href="tel:+201097521640">01097521640</a></li><li>Instagram: [add handle]</li><li>TikTok: [add handle]</li><li>Location: [add location]</li></ul></section>`};
+const product=b=>`<section class="band split" style="--c:${b.c};--t:${b.t||'#1c1022'}"><div><h1 lang="ar" dir="rtl" style="text-align:left">${b.n}</h1><h3>${b.en}</h3><p>${b.s}</p></div>${art(b)}</section><section class="split"><div><h2>Why this box</h2><p>${b.why}</p></div><div><h2>What it feels like</h2><p>${b.exp}</p></div></section><section class="split"><div><h2>Planned contents</h2><ul>${b.inc.map(i=>`<li>${i}</li>`).join('')}</ul><p><small>Final contents are still to be confirmed. ${b.note||''}</small></p></div><div><h2>How it works</h2><ol>${b.how.map(i=>`<li>${i}</li>`).join('')}</ol></div></section><section><h2>Want this box?</h2><p>Price: [to be announced]. Availability: [to be announced].</p><a class="btn" href="#contact">Ask about this box</a></section>`;
+function show(){const h=location.hash.slice(1)||'home',b=B.find(x=>x.id===h);app.innerHTML=b?product(b):(P[h]||P.home)();document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+const app=document.getElementById('app');addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
